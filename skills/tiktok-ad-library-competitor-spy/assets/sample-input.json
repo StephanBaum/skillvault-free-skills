@@ -1,0 +1,48 @@
+{
+  "query": "skincare serum",
+  "region": "DE",
+  "sourceMode": "offline-sample",
+  "referenceDate": "2026-12-27",
+  "ads": [
+    {
+      "id": "tt_901",
+      "advertiser": "GlowLab",
+      "firstShownDate": "2026-11-10",
+      "lastShownDate": "2026-12-27",
+      "reachMin": 250000,
+      "reachMax": 400000,
+      "hookText": "Stop wasting money on 5-step routines—this one peptide fix clears redness in 14 days.",
+      "cta": "Shop Now"
+    },
+    {
+      "id": "tt_902",
+      "advertiser": "DermaPure",
+      "firstShownDate": "2026-11-28",
+      "lastShownDate": "2026-12-27",
+      "reachMin": 120000,
+      "reachMax": 200000,
+      "hookText": "Over 18,000 verified 5-star reviews say this serum replaced their primer.",
+      "cta": "Learn More"
+    },
+    {
+      "id": "tt_903",
+      "advertiser": "ClearSkin Co",
+      "firstShownDate": "2026-12-14",
+      "lastShownDate": "2026-12-27",
+      "reachMin": 40000,
+      "reachMax": 80000,
+      "hookText": "Watch this live before and after texture test on sensitive skin.",
+      "cta": "Try Now"
+    },
+    {
+      "id": "tt_904",
+      "advertiser": "FastBeauty",
+      "firstShownDate": "2026-12-24",
+      "lastShownDate": "2026-12-27",
+      "reachMin": 5000,
+      "reachMax": 12000,
+      "hookText": "Limited weekend sale 30% off starter bundle today only.",
+      "cta": "Order Now"
+    }
+  ]
+}

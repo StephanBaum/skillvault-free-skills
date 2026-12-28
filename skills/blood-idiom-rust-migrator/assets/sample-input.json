@@ -1,0 +1,13 @@
+{
+  "files": [
+    {
+      "path": "main.blood",
+      "content": "namespace demo.app;\nuse std::fs\n/* old block comment */\nfn load(path: String) needs { std.sys.Fs } -> u64 {\n    let mut count = path.len as u64\n    let msg = \"path=$user.path\"\n    let items = Vec.new<u64>()\n    let ok = Ok(count)\n    let mapped = items.filter(|x| x > 0)\n    let first = std.os.args()[1]\n    std.os.exit(0)\n    count\n}"
+    },
+    {
+      "path": "blood.toml",
+      "content": "[package]\nname = \"demo\"\n"
+    }
+  ],
+  "compilerOutput": "error: live_view: write conflicts with borrowed view\nerror: linear_not_consumed: fd leaked"
+}

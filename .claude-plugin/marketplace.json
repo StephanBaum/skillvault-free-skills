@@ -1,0 +1,19 @@
+{
+  "name": "skillvault-free-skills-marketplace",
+  "owner": {
+    "name": "SkillVault Studio"
+  },
+  "description": "Free open-standard MIT AI agent skills by SkillVault Studio (Payload CMS Zero-Mod Operator + companion pro automation catalog).",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "skillvault-free-skills",
+      "description": "Control any live Payload CMS v2 or v3 instance straight from Claude Code or Cursor with zero backend plugin changes—featuring GET /api/access autodiscovery, JWT refresh, bracket-notation filters, media uploads, plus 6 optional BYOK / standard MCP tools for AI hero artwork, cutouts, upscaling, legacy page migration, and SEO keyword validation.",
+      "version": "1.4.0",
+      "source": {
+        "source": "github",
+        "repo": "https://github.com/StephanBaum/skillvault-free-skills.git"
+      }
+    }
+  ]
+}

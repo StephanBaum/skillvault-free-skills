@@ -1,0 +1,82 @@
+{
+  "direction": "matlab_to_latex",
+  "equations": [
+    {
+      "label": "drag_force",
+      "direction": "matlab_to_latex",
+      "matlab": "F_d = (0.5 .* rho .* C_d .* A .* v.^2) / 1"
+    },
+    {
+      "label": "damped_response",
+      "direction": "matlab_to_latex",
+      "matlab": "y_t = y_0 .* exp(-zeta .* omega_n .* t) .* cos(omega_d .* t)"
+    },
+    {
+      "label": "quad_root",
+      "direction": "latex_to_matlab",
+      "latex": "x = \\frac{-b + \\sqrt{b^2 - 4 a c}}{2 a}"
+    }
+  ],
+  "symbolTable": {
+    "F_d": {
+      "description": "Aerodynamic drag force",
+      "unit": "N"
+    },
+    "rho": {
+      "description": "Fluid density",
+      "unit": "kg/m^3"
+    },
+    "C_d": {
+      "description": "Drag coefficient",
+      "unit": "1"
+    },
+    "A": {
+      "description": "Reference frontal area",
+      "unit": "m^2"
+    },
+    "v": {
+      "description": "Free-stream velocity",
+      "unit": "m/s"
+    },
+    "y_t": {
+      "description": "Displacement response",
+      "unit": "m"
+    },
+    "y_0": {
+      "description": "Initial displacement",
+      "unit": "m"
+    },
+    "zeta": {
+      "description": "Damping ratio",
+      "unit": "1"
+    },
+    "omega_n": {
+      "description": "Natural angular frequency",
+      "unit": "rad/s"
+    },
+    "omega_d": {
+      "description": "Damped angular frequency",
+      "unit": "rad/s"
+    },
+    "t": {
+      "description": "Time",
+      "unit": "s"
+    },
+    "x": {
+      "description": "Quadratic root",
+      "unit": "1"
+    },
+    "a": {
+      "description": "Quadratic coefficient",
+      "unit": "1"
+    },
+    "b": {
+      "description": "Linear coefficient",
+      "unit": "1"
+    },
+    "c": {
+      "description": "Constant term",
+      "unit": "1"
+    }
+  }
+}

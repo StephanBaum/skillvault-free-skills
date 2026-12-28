@@ -1,0 +1,12 @@
+{
+  "thesisClaim": "Adaptive feedback cuts grading latency after intervention across all five lab cohorts",
+  "journalStyle": "APA 7",
+  "tableText": "| Cohort | Baseline_min | Post_min |\n| :--- | :---: | :---: |\n| Lab A | 42 | 24 |\n| Lab B | 39 | 26 |\n| Lab C | 45 | 21 |\n| Lab D | 38 | 28 |\n| Lab E | 41 | 22 |",
+  "proposedChart": {
+    "type": "grouped bar",
+    "yAxisMin": 18,
+    "palette": "rainbow",
+    "title": "Results Comparison",
+    "hasErrorBars": false
+  }
+}

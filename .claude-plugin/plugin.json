@@ -1,0 +1,29 @@
+{
+  "name": "skillvault-free-skills",
+  "version": "1.4.0",
+  "description": "Control any live Payload CMS v2 or v3 instance straight from Claude Code or Cursor with zero backend plugin changes—featuring GET /api/access autodiscovery, JWT refresh, bracket-notation filters, media uploads, plus 6 optional BYOK / standard MCP tools for AI hero artwork, cutouts, upscaling, legacy page migration, and SEO keyword validation.",
+  "author": {
+    "name": "SkillVault Studio"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/payload-zero-mod-operator",
+    "./skills/meta-ad-library-spy",
+    "./skills/eu-us-company-kyb-checker",
+    "./skills/buffett-munger-5-min-stock-screen",
+    "./skills/anti-slop-prompt-copy-humanizer",
+    "./skills/viral-short-hook-script-studio",
+    "./skills/bogleheads-3-fund-fee-drag-advisor",
+    "./skills/fire-coast-fire-freedom-advisor",
+    "./skills/tiktok-ad-library-competitor-spy",
+    "./skills/kinetic-captions-ffmpeg-shorts-cutter",
+    "./skills/academic-prose-clarity-editor",
+    "./skills/academic-quote-citation-standards",
+    "./skills/matlab-formula-latex-translator",
+    "./skills/thesis-table-to-didactic-chart-architect",
+    "./skills/ai-draft-report-fact-checker",
+    "./skills/blood-idiom-rust-migrator",
+    "./skills/social-authority-content-framework-router",
+    "./skills/scope-lock-brief-triage"
+  ]
+}
