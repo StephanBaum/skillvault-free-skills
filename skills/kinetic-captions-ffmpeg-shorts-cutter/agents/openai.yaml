@@ -1,0 +1,6 @@
+interface:
+  display_name: "Kinetic Captions & Shorts Auto-Cutter (Free)"
+  short_description: "Auto-cut 9:16 Shorts with word-highlighted kinetic ASS captions, TikTok/Reels safe-zone checks, and ready FFmpeg render scripts."
+  default_prompt: "Build karaoke ASS captions and an FFmpeg 9:16 render script from my transcript"
+policy:
+  allow_implicit_invocation: true

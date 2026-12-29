@@ -1,0 +1,6 @@
+interface:
+  display_name: "FIRE & Coast-FIRE Freedom Number Calculator"
+  short_description: "Calculate Lean, Regular, and Fat FIRE targets at 4.0% and 3.5% SWR, exact Coast-FIRE today, Barista gap, and years shaved by +5% savings fre"
+  default_prompt: "I am 32 targeting age 55, spending $50k/yr, netting $92k/yr, with $180k invested, $35k cash, saving $3,500/mo at 5% real return."
+policy:
+  allow_implicit_invocation: true

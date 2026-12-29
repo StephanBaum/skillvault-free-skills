@@ -1,0 +1,6 @@
+interface:
+  display_name: "Payload CMS Zero-Mod Content Operator (Free)"
+  short_description: "Inspect, query, and safely update Payload CMS v2/v3 collections over standard endpoints without installing plugins or editing code."
+  default_prompt: "Discover all collections on my live Payload CMS and list the 10 latest German drafts"
+policy:
+  allow_implicit_invocation: true

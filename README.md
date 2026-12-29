@@ -1,10 +1,5 @@
 # SkillVault Studio — Free Open-Standard AI Agent Skills
 
-[![18 Free MIT Skills](https://img.shields.io/badge/Free_MIT_Skills-18-10B981?style=flat-square)](https://github.com/StephanBaum/skillvault-free-skills) [![Full Pro Vault](https://img.shields.io/badge/Full_Vault-111_Skills_%2449-6366F1?style=flat-square)](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/) [![Live Web Tools](https://img.shields.io/badge/Free_Web_Tools-3_Live-F59E0B?style=flat-square)](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/) [![MCP Market](https://img.shields.io/badge/MCP_Market-3_Mega--Suites-0EA5E9?style=flat-square)](https://mcpmarket.com/sellers/toptier)
-
-> **Try 3 Free Live Interactive Browser Tools (Zero Signup):** [SEO & GEO HTML Auditor](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/) · [HTML to Elementor Pro JSON Cloner](https://stephanbaum.github.io/skillvault-store/tools/elementor-json-cloner/) · [SRE MTTR & SLA Burn Calculator](https://stephanbaum.github.io/skillvault-store/tools/sre-postmortem-calculator/)
-> **Full 111-Skill Vault (`$49` one-time, Save `$689`):** [143-Page Catalog](https://stephanbaum.github.io/skillvault-store/) · [Whop Store (131 Paid Products)](https://whop.com/brussobaum-de/products/) · [MCP Market](https://mcpmarket.com/sellers/toptier)
-
 Install **18 free MIT-licensed agent skills** in one command (works in Claude Code, Cursor, Codex CLI, Gemini CLI & OpenClaw):
 
 ### Option 1: Install via `skills.sh` (Claude Code, Cursor, Codex, Gemini CLI)

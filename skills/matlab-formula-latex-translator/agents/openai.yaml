@@ -1,0 +1,6 @@
+interface:
+  display_name: "MATLAB Formula to LaTeX & Symbol Table (Free)"
+  short_description: "Translate MATLAB/Octave equation blocks cleanly into thesis-ready LaTeX equations and complete SI nomenclature tables offline."
+  default_prompt: "Convert these MATLAB formulas into numbered LaTeX equations and build my thesis List of Symbols."
+policy:
+  allow_implicit_invocation: true

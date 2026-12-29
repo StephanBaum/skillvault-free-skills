@@ -1,0 +1,6 @@
+interface:
+  display_name: "Buffett & Munger 5-Minute Stock & Moat Screener"
+  short_description: "Kill value traps and hype stocks in 5 minutes with a zero-setup 10-point Buffett & Munger moat check, Owner Earnings quality, and 30% buy-be"
+  default_prompt: "Run a 5-minute Buffett & Munger stock screen on ACME ($128/share, Net Income 1000, D&A 200, Maint CapEx 180, Debt 1400, Cash 900, 100 shares, ROIC 24%, wide moat)."
+policy:
+  allow_implicit_invocation: true

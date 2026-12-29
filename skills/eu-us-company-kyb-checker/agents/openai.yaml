@@ -1,0 +1,6 @@
+interface:
+  display_name: "EU & US Official Company KYB Checker (Free)"
+  short_description: "Verify EU and US business registrations, active legal standing, and sanctions watchlists before signing vendors or clients."
+  default_prompt: "Verify Nordic Robotics GmbH in Germany and check if their EU VAT ID is valid before onboarding"
+policy:
+  allow_implicit_invocation: true

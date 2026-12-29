@@ -1,0 +1,6 @@
+interface:
+  display_name: "Social Authority Frameworks: AIDA, STAR, SCQA & HEAR"
+  short_description: "Free router that matches any post idea to AIDA, STAR, FAB, HERO, SCQA, or HEAR, audits all 4 beats, checks folds, and catches AI slop."
+  default_prompt: "Pick the best authority framework for my LinkedIn draft and audit missing beats and AI slop."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bogleheads 3-Fund Portfolio & Fee-Drag Calculator"
+  short_description: "Uncover hidden mutual fund and advisor fee drag over decades vs. a 0.04% index baseline and get exact 3-fund allocation and rebalance trades"
+  default_prompt: "Audit my portfolio: $120,000 balance, $1,500/mo contribution, 25 yrs, 7% gross return, 0.60% fund fee, 0.50% advisor fee, age 38 balanced (68% US / 12% Intl / 20% Bond)."
+policy:
+  allow_implicit_invocation: true

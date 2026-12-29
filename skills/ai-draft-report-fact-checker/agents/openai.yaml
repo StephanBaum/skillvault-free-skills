@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Draft, Pitch Deck & Report Fact-Checker"
+  short_description: "Catch hallucinated stats, dead links, and quote drift in AI-generated reports and decks before sending to clients or investors."
+  default_prompt: "Fact-check my Series A SaaS market brief draft and flag every bad stat or broken link"
+policy:
+  allow_implicit_invocation: true

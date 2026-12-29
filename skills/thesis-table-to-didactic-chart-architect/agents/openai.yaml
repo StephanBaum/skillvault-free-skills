@@ -1,0 +1,6 @@
+interface:
+  display_name: "Thesis Table to Didactic Chart Blueprint (Free)"
+  short_description: "Profile any raw table and thesis claim to pick the clearest, most honest chart type, block visual lies, and write APA/IEEE captions."
+  default_prompt: "Analyze this results table and recommend the clearest honest chart to prove my thesis claim."
+policy:
+  allow_implicit_invocation: true

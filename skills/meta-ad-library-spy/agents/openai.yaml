@@ -1,0 +1,6 @@
+interface:
+  display_name: "Meta Ad Library Competitor Spy (Free)"
+  short_description: "Find evergreen rival Meta ads running 60–90+ days, rank proven hooks by longevity, and export ready-to-shoot swipe briefs."
+  default_prompt: "Spy on active Meta ads for pour-over coffee brands in the US and rank their winning hooks"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Blood Idiom & Rust-to-Blood Syntax Auditor"
+  short_description: "Audit Blood files for 16 Rust syntax traps and decode 30+ compiler refusal codes offline with zero external keys."
+  default_prompt: "Audit main.blood and blood.toml for Rust syntax traps and decode this live_view error."
+policy:
+  allow_implicit_invocation: true

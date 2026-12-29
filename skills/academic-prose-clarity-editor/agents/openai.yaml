@@ -1,0 +1,6 @@
+interface:
+  display_name: "Academic Prose Clarity & Journal Style Editor"
+  short_description: "Tighten dense academic drafts into crisp journal prose while proving 100% of citations, DOIs, statistics, and LaTeX stay intact."
+  default_prompt: "Tighten this academic discussion paragraph for a peer-reviewed journal without changing any citation or p-value"
+policy:
+  allow_implicit_invocation: true

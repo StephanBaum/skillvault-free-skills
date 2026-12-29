@@ -1,0 +1,6 @@
+interface:
+  display_name: "TikTok Ad Library & Viral Hook Spy (Free)"
+  short_description: "Find winning TikTok ads running longest, classify proven 0–3s hook archetypes, and export ready-to-film counter-scripts free."
+  default_prompt: "Spy on TikTok skincare serum ads in Germany and find the top winning hooks"
+policy:
+  allow_implicit_invocation: true

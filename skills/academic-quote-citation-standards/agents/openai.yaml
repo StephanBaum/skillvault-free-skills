@@ -1,0 +1,6 @@
+interface:
+  display_name: "Academic Quote & Citation Standards Checker"
+  short_description: "Audit direct quotes, pinpoint page locators, and references against APA 7, MLA 9, Chicago 17, IEEE, and Harvard rules offline."
+  default_prompt: "Audit my draft quotes and bibliography against APA 7 standards and export clean BibTeX"
+policy:
+  allow_implicit_invocation: true
