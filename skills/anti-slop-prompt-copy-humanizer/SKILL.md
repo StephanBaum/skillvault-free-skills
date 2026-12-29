@@ -119,4 +119,5 @@ Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (
 | [**SEO & AI Overview Competitor Gap Engine**](https://whop.com/brussobaum-de/products?utm_source=free-skill&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=seo-ai-overview-gap-engine) | Research & SEO | $9.99 | Find 100+ competitor SEO & AI Overview gaps for ~$0.08 — skip $129/mo suites |
 
 - **Primary Catalog & Bundles:** https://whop.com/brussobaum-de/products?utm_source=free-skill&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=skillvault-funnel&utm_content=skill-md-footer
+- **Agensi.io (Zero-API-Key Managed MCP):** https://www.agensi.io/creators/stephano?utm_source=free-skill&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=skillvault-funnel
 - **Whop All-Access Pass:** https://whop.com/brussobaum-de/products?utm_source=free-skill&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=skillvault-funnel
