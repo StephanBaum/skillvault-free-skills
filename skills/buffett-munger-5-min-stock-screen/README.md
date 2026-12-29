@@ -33,7 +33,7 @@ Passed the 5-minute moat sniff test? Run the full 10-year Owner Earnings DCF or 
 - [**Warren Buffett 20-Slot Punch Card Advisor**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=buffett-munger-5-min-stock-screen&utm_campaign=buffett-punch-card-value-advisor) ($12.99) — ONLY 20 LIFETIME BETS
 
 - **Recommended Bundle:** [Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills) — $24.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=buffett-munger-5-min-stock-screen&utm_campaign=wealth-legends-complete-9-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=buffett-munger-5-min-stock-screen&utm_campaign=skillvault-all-access)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 111 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=buffett-munger-5-min-stock-screen&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

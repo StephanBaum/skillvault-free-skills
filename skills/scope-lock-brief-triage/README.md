@@ -33,7 +33,7 @@ Locked a clean 15-line Scope Contract? Escalate complex strategy trees with MECE
 - [**Pieter Levels MAKE 7-Day Micro-SaaS Scope Cutter OS**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=scope-lock-brief-triage&utm_campaign=pieter-levels-ship-fast-os) ($4.99) — Cut 75% of your bloated MVP spec & ship by Sunday
 
 - **Recommended Bundle:** [Executive Ops, Legal, Strategy & Compliance Pack (6 Skills) — $14.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=scope-lock-brief-triage&utm_campaign=executive-ops-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=scope-lock-brief-triage&utm_campaign=skillvault-all-access)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 111 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=scope-lock-brief-triage&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

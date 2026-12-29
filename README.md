@@ -1,8 +1,9 @@
 # SkillVault Studio — Free Open-Standard AI Agent Skills
 
-[![18 Free MIT Skills](https://img.shields.io/badge/Free_MIT_Skills-18-10B981?style=flat-square)](https://github.com/StephanBaum/skillvault-free-skills) [![Full Pro Vault](https://img.shields.io/badge/Full_Vault-108_Skills_%2449-6366F1?style=flat-square)](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/) [![MCP Market](https://img.shields.io/badge/MCP_Market-3_Mega--Suites-0EA5E9?style=flat-square)](https://mcpmarket.com/sellers/toptier) [![Zero Lock-In](https://img.shields.io/badge/Standard-SKILL.md_Zero_Lock--In-F59E0B?style=flat-square)](https://stephanbaum.github.io/skillvault-store/)
+[![18 Free MIT Skills](https://img.shields.io/badge/Free_MIT_Skills-18-10B981?style=flat-square)](https://github.com/StephanBaum/skillvault-free-skills) [![Full Pro Vault](https://img.shields.io/badge/Full_Vault-111_Skills_%2449-6366F1?style=flat-square)](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/) [![Live Web Tools](https://img.shields.io/badge/Free_Web_Tools-3_Live-F59E0B?style=flat-square)](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/) [![MCP Market](https://img.shields.io/badge/MCP_Market-3_Mega--Suites-0EA5E9?style=flat-square)](https://mcpmarket.com/sellers/toptier)
 
-> **Full 108-Skill Production Vault (`$49` one-time, Save `$654`):** [Browse all 137 pages & live previews](https://stephanbaum.github.io/skillvault-store/) · [Instant ZIP on Whop (128 Products)](https://whop.com/brussobaum-de/products/) · [3 Paid Mega-Suites on MCP Market](https://mcpmarket.com/sellers/toptier)
+> **Try 3 Free Live Interactive Browser Tools (Zero Signup):** [SEO & GEO HTML Auditor](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/) · [HTML to Elementor Pro JSON Cloner](https://stephanbaum.github.io/skillvault-store/tools/elementor-json-cloner/) · [SRE MTTR & SLA Burn Calculator](https://stephanbaum.github.io/skillvault-store/tools/sre-postmortem-calculator/)
+> **Full 111-Skill Vault (`$49` one-time, Save `$689`):** [143-Page Catalog](https://stephanbaum.github.io/skillvault-store/) · [Whop Store (131 Paid Products)](https://whop.com/brussobaum-de/products/) · [MCP Market](https://mcpmarket.com/sellers/toptier)
 
 Install **18 free MIT-licensed agent skills** in one command (works in Claude Code, Cursor, Codex CLI, Gemini CLI & OpenClaw):
 
@@ -182,7 +183,7 @@ ls skills/scope-lock-brief-triage/scripts/
 
 ---
 
-## Upgrade: Full 90-Skill Production Automation Vault (BYOK `.env` + Any MCP)
+## Upgrade: Full 93-Skill Production Automation Vault (BYOK `.env` + Any MCP)
 
 Every paid skill ships with **zero-dependency Node.js deterministic scripts**, a **BYOK `.env` CLI runner (`scripts/byok-tools.mjs`)**, and **optional MCP compatibility** — zero vendor lock-in.
 
@@ -282,6 +283,9 @@ Every paid skill ships with **zero-dependency Node.js deterministic scripts**, a
 | [**LLM Fine-Tuning & Eval Prompt Dataset Builder (JSONL)**](https://stephanbaum.github.io/skillvault-store/skills/llm-eval-dataset-builder/?utm_source=github-free-repo&utm_medium=catalog-table&utm_campaign=llm-eval-dataset-builder) | LLM Ops & Testing | BYOK `.env` + MCP | **$12.99** (Instant Buy) |
 | [**Blameless SRE Incident Postmortem & Timeline Engine**](https://stephanbaum.github.io/skillvault-store/skills/sre-incident-postmortem-engine/?utm_source=github-free-repo&utm_medium=catalog-table&utm_campaign=sre-incident-postmortem-engine) | DevOps & Cloud | BYOK `.env` + MCP | **$9.99** (Instant Buy) |
 | [**Causal Timeline & Multi-Document Event Forensics Engine**](https://stephanbaum.github.io/skillvault-store/skills/causal-timeline-forensics-engine/?utm_source=github-free-repo&utm_medium=catalog-table&utm_campaign=causal-timeline-forensics-engine) | Research & Analysis | BYOK `.env` + MCP | **$14.99** (Instant Buy) |
+| [**Multi-Asset Stock, Crypto, Gold & Forex Signal Desk**](https://stephanbaum.github.io/skillvault-store/skills/multi-asset-trading-signal-desk/?utm_source=github-free-repo&utm_medium=catalog-table&utm_campaign=multi-asset-trading-signal-desk) | Trading & Investing | BYOK `.env` + MCP | **$14.99** (Instant Buy) |
+| [**Autonomous PR Code Reviewer & Security Gatekeeper**](https://stephanbaum.github.io/skillvault-store/skills/autonomous-pr-code-reviewer/?utm_source=github-free-repo&utm_medium=catalog-table&utm_campaign=autonomous-pr-code-reviewer) | Code Quality & Review | BYOK `.env` + MCP | **$9.99** (Instant Buy) |
+| [**DESIGN.md Brand System & WCAG Token Architect**](https://stephanbaum.github.io/skillvault-store/skills/design-md-brand-system-architect/?utm_source=github-free-repo&utm_medium=catalog-table&utm_campaign=design-md-brand-system-architect) | UX & UI Design | BYOK `.env` + MCP | **$9.99** (Instant Buy) |
 
 ### Discounted Thematic Bundles
 
@@ -301,7 +305,7 @@ Every paid skill ships with **zero-dependency Node.js deterministic scripts**, a
 | [**Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills)**](https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-complete-9-pack/?utm_source=github-free-repo&utm_medium=bundle-table&utm_campaign=wealth-legends-complete-9-pack) | 10 skills | ~~$126.90~~ **$24.99** (Save $101.91) |
 | [**Viral Creator, Video & Sponsorship Pack (5 Skills)**](https://stephanbaum.github.io/skillvault-store/bundles/viral-creator-media-pack/?utm_source=github-free-repo&utm_medium=bundle-table&utm_campaign=viral-creator-media-pack) | 5 skills | ~~$17.00~~ **$12.99** (Save $4.01) |
 | [**Viral Builders, Roblox, Carousels & n8n Pack (5 Skills)**](https://stephanbaum.github.io/skillvault-store/bundles/viral-builders-automation-pack/?utm_source=github-free-repo&utm_medium=bundle-table&utm_campaign=viral-builders-automation-pack) | 5 skills | ~~$23.00~~ **$14.99** (Save $8.01) |
-| [**SkillVault Complete All-Access Vault (All 108 Skills)**](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/?utm_source=github-free-repo&utm_medium=bundle-table&utm_campaign=skillvault-all-access) | 108 skills | ~~$703.87~~ **$49** (Save $654.87) |
+| [**SkillVault Complete All-Access Vault (All 111 Skills)**](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/?utm_source=github-free-repo&utm_medium=bundle-table&utm_campaign=skillvault-all-access) | 111 skills | ~~$738.84~~ **$49** (Save $689.84) |
 | [**Pro Engineering, Editorial & AI Ops 5-Pack (5-in-1)**](https://stephanbaum.github.io/skillvault-store/bundles/high-ticket-pro-workflows-pack/?utm_source=github-free-repo&utm_medium=bundle-table&utm_campaign=high-ticket-pro-workflows-pack) | 5 skills | ~~$69.96~~ **$29.99** (Save $39.97) |
 | [**Blood Lang Systems, Security & Verify Suite (3-in-1)**](https://stephanbaum.github.io/skillvault-store/bundles/blood-lang-systems-pack/?utm_source=github-free-repo&utm_medium=bundle-table&utm_campaign=blood-lang-systems-pack) | 3 skills | ~~$17.98~~ **$14.99** (Save $2.99) |
 | [**Academic Writing & Evidence Suite (5-in-1)**](https://stephanbaum.github.io/skillvault-store/bundles/academic-writing-evidence-pack/?utm_source=github-free-repo&utm_medium=bundle-table&utm_campaign=academic-writing-evidence-pack) | 5 skills | ~~$23.97~~ **$16.99** (Save $6.98) |

@@ -1,19 +1,15 @@
 ---
 name: social-authority-content-framework-router
 description: >-
-  Route any rough post idea or draft to the optimal social authority framework among AIDA
-  (Attention-Interest-Desire-Action), STAR (Situation-Task-Action-Result), FAB
-  (Features-Advantages-Benefits), HERO (Hook-Explanation-Result-Offer), SCQA
-  (Situation-Complication-Question-Answer), and HEAR (Hook-Example-Analysis-Recommendation).
-  Audits 4-beat completeness 0-100, platform above-the-fold limits (LinkedIn 210 chars,
-  Instagram 125, X 280, Shorts 18 words), paragraph density, and AI-slop cliches. Produces
-  verdict (AUTHORITY_POST_READY, MISSING_BEATS_REVISE, GENERIC_DRAFT_REBUILD),
-  framework-comparison.csv, authority-post-brief.md, and framework-audit.json. Use when
-  the user asks which content framework to use, to structure a LinkedIn/IG/X authority
-  post, or to audit a draft with AIDA/STAR/FAB/HERO/SCQA/HEAR.
+  Route any rough post idea or draft to the optimal social authority framework among
+  AIDA, STAR, FAB, HERO, SCQA, and HEAR. Audits 4-beat completeness 0-100, platform
+  above-the-fold limits (LinkedIn 210, IG 125, X 280, Shorts 18 words), paragraph
+  density, and AI-slop cliches. Outputs verdict, framework-comparison.csv, and
+  authority-post-brief.md. Use when asked which content framework fits a post or to audit
+  a LinkedIn, Instagram, or X authority draft. Not for long-form SEO blog articles.
 license: MIT
 compatibility: Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw (Node.js >= 20 · BYOK .env or Any MCP)
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Social Authority Frameworks: AIDA, STAR, SCQA & HEAR
@@ -80,7 +76,7 @@ Keep chat **under 12 lines**:
 
 ## Companion Paid Skills & Bundles (SkillVault Studio)
 
-Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (BYOK `.env` + MCP) catalog — all 90 paid production skills (**$703.87 individual value**) or the **SkillVault Complete All-Access Vault (All 108 Skills) ($49)**:
+Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (BYOK `.env` + MCP) catalog — all 93 paid production skills (**$738.84 individual value**) or the **SkillVault Complete All-Access Vault (All 111 Skills) ($49)**:
 
 | Skill | Category | Price | Outcome |
 | :--- | :--- | ---: | :--- |

@@ -116,7 +116,7 @@ Once you isolate a competitor's winning Meta ads, unlock the matching specialist
 
 ## Companion Paid Skills & Bundles (SkillVault Studio)
 
-Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (BYOK `.env` + MCP) catalog — all 90 paid production skills (**$703.87 individual value**) or the **SkillVault Complete All-Access Vault (All 108 Skills) ($49)**:
+Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (BYOK `.env` + MCP) catalog — all 93 paid production skills (**$738.84 individual value**) or the **SkillVault Complete All-Access Vault (All 111 Skills) ($49)**:
 
 | Skill | Category | Price | Outcome |
 | :--- | :--- | ---: | :--- |

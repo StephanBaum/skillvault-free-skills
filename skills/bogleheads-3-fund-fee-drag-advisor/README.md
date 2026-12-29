@@ -33,7 +33,7 @@ Cut hidden fund fees down to 0.04%? Pair your passive core with Benjamin Graham 
 - [**Wealth Legends Board: 9 Billionaire Advisors OS**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=bogleheads-3-fund-fee-drag-advisor&utm_campaign=wealth-legends-board-of-9-advisors) ($9.99) — 9 LEGENDS VOTE YOUR BET
 
 - **Recommended Bundle:** [Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills) — $24.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=bogleheads-3-fund-fee-drag-advisor&utm_campaign=wealth-legends-complete-9-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=bogleheads-3-fund-fee-drag-advisor&utm_campaign=skillvault-all-access)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 111 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=bogleheads-3-fund-fee-drag-advisor&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

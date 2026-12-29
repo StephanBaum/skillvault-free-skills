@@ -33,7 +33,7 @@ Locked the cleanest honest chart blueprint? Compile it directly into pure SVG, M
 - [**Academic Prose Clarity & Journal Style Editor**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=academic-prose-clarity-editor) (Free) — CUT BLOAT. PUBLISH FAST.
 
 - **Recommended Bundle:** [Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1) — $19.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=stem-formulas-visuals-lean-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=skillvault-all-access)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 111 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

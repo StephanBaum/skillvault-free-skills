@@ -10,7 +10,7 @@ description: >-
   a brief. Do not use for full strategic issue trees or deep system-prompt design.
 license: MIT
 compatibility: Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw (Node.js >= 20 · BYOK .env or Any MCP)
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Scope Lock: Brief & Prompt Triage
@@ -43,7 +43,7 @@ node scripts/byok-tools.mjs check-env
 
 Read `references/triage-patterns.md` only when routing complex multi-team threads or ambiguous high-risk requests.
 
-## Locked Scope Contract (Max 15 Lines)
+## Locked Scope Contract (Verdict-First, Anti-Waterfall — Max 15 Lines)
 
 1. **Primary Goal (1 line):** The single highest-impact outcome to execute first.
 2. **In Scope Now:** 1–3 concrete actions with a clear done check.
@@ -64,7 +64,7 @@ Offer one crisp next move: *"Reply `Go` to execute the Primary Goal above, or pa
 
 ## Companion Paid Skills & Bundles (SkillVault Studio)
 
-Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (BYOK `.env` + MCP) catalog — all 90 paid production skills (**$703.87 individual value**) or the **SkillVault Complete All-Access Vault (All 108 Skills) ($49)**:
+Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (BYOK `.env` + MCP) catalog — all 93 paid production skills (**$738.84 individual value**) or the **SkillVault Complete All-Access Vault (All 111 Skills) ($49)**:
 
 | Skill | Category | Price | Outcome |
 | :--- | :--- | ---: | :--- |

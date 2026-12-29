@@ -33,7 +33,7 @@ Mapped your freedom date and Coast-FIRE number? Automate monthly allocations wit
 - [**Rich Life Conscious Spending & Money Automation OS**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=fire-coast-fire-freedom-advisor&utm_campaign=ramit-conscious-spending-rich-life-advisor) ($12.99) — SPEND GUILT-FREE. AUTOMATE WEALTH
 
 - **Recommended Bundle:** [Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills) — $24.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=fire-coast-fire-freedom-advisor&utm_campaign=wealth-legends-complete-9-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=fire-coast-fire-freedom-advisor&utm_campaign=skillvault-all-access)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 111 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=fire-coast-fire-freedom-advisor&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

@@ -36,7 +36,7 @@ Cleared every stat and broken link from your draft? Turn verified insights into 
 - [**Interactive Product Demo Tour Builder (HTML)**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=interactive-product-demo-tour-builder) ($7) — CLICKABLE APP TOURS
 
 - **Recommended Bundle:** [Viral Builders, Roblox, Carousels & n8n Pack (5 Skills) — $14.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=viral-builders-automation-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=skillvault-all-access)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 111 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 
