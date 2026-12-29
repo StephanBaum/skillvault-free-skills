@@ -32,7 +32,7 @@ Locked your 2-second hook and 45s script? Turn it into animated faceless Shorts 
 - [**Faceless Shorts & Animated Explainer Studio**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=viral-short-hook-script-studio&utm_campaign=faceless-shorts-explainer-studio) ($9.99) — VIRAL SHORTS ZERO API KEYS
 - [**47 Psychological Hooks Engine & Viral Opener Lab**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=viral-short-hook-script-studio&utm_campaign=psychological-hooks-engine) ($2.99) — Stop the scroll in 3 seconds with 47 proven psychological hooks
 
-- **Recommended Bundle:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=viral-short-hook-script-studio&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=viral-short-hook-script-studio&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

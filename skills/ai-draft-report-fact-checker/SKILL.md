@@ -81,7 +81,7 @@ Keep chat **under 12 lines** and lead with the decision:
 
 ## Companion Paid Skills & Bundles (SkillVault Studio)
 
-Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (BYOK `.env` + MCP) catalog — all 85 paid production skills (**$633.91 individual value**) or the **SkillVault Complete All-Access Vault (All 103 Skills) ($49)**:
+Enjoying this free MIT skill? Explore the full **SkillVault Studio** dual-mode (BYOK `.env` + MCP) catalog — all 90 paid production skills (**$703.87 individual value**) or the **SkillVault Complete All-Access Vault (All 108 Skills) ($49)**:
 
 | Skill | Category | Price | Outcome |
 | :--- | :--- | ---: | :--- |

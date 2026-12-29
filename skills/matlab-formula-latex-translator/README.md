@@ -33,7 +33,7 @@ Translated your MATLAB and LaTeX equations cleanly? Audit SI dimensional homogen
 - [**MATLAB Formula & Parameter Sweep Didactic Plot Lab**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=matlab-formula-plot-didactic-lab) ($7.99) — Plot Models. Show Regimes.
 
 - **Recommended Bundle:** [Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1) — $19.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=stem-formulas-visuals-lean-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=skillvault-all-access)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

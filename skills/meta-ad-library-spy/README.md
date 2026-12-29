@@ -37,7 +37,7 @@ Found winning competitor Meta hooks? Reverse-engineer their landing page funnel,
 - [**Meta Ad Policy & Rejection Pre-Flight Checker**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-ad-policy-compliance-checker) ($2.49) — Catch Meta ad policy bans before you publish — 28-rule pre-flight linter
 
 - **Recommended Bundle:** [Meta Ads Full-Stack Mastery Pack (9 Skills) — $14.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-ads-mastery-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=skillvault-all-access)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

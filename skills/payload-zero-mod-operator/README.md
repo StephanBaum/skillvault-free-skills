@@ -36,7 +36,7 @@ Already automating client CMS operations? Add automated lead audits, SOC 2 evide
 - [**Lead Audit Sniper**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=lead-audit-sniper) ($9.99) — Turn 1 prompt into a verified, audit-backed B2B prospect list
 - [**Hormozi $100M Sales Playbook OS**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=hormozi-sales-playbook) ($4.99) — The complete $100M Offers, Leads, Money Models & C.L.O.S.E.R. engine — with real math
 
-- **Recommended Bundle:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [SkillVault Complete All-Access Vault (All 108 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 
