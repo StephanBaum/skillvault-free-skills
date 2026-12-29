@@ -12,6 +12,11 @@ npx skills add StephanBaum/skillvault-free-skills
 /plugin marketplace add StephanBaum/skillvault-free-skills
 ```
 
+> **Try 3 Live Deterministic Engines Right in Your Browser (Zero Install, Zero Signup):**
+> [5-Pillar SEO & AI Search (GEO) Auditor](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/?utm_source=github&utm_medium=readme&utm_campaign=free_skills_hero) · [HTML to Elementor Pro JSON Cloner](https://stephanbaum.github.io/skillvault-store/tools/elementor-json-cloner/?utm_source=github&utm_medium=readme&utm_campaign=free_skills_hero) · [SRE Incident MTTR & SLA Error-Budget Calculator](https://stephanbaum.github.io/skillvault-store/tools/sre-postmortem-calculator/?utm_source=github&utm_medium=readme&utm_campaign=free_skills_hero)
+>
+> **Want all 111 Audited AI Agent Skills + 20 Pro Bundles?** One-time ZIP download ($49, zero subscriptions) — use code **`JAN20`** for **20% Off ($39.20)** in January: [Get Instant Access on Whop →](https://whop.com/checkout/plan_boiAdv3XEcCXl?utm_source=github&utm_medium=readme&utm_campaign=free_skills_jan20)
+
 ## Included Free Skills (MIT — 18 Skills)
 
 ### `payload-zero-mod-operator` — Payload CMS Zero-Mod Operator
@@ -309,7 +314,7 @@ Every paid skill ships with **zero-dependency Node.js deterministic scripts**, a
 
 ### Live Storefronts
 
-- **SkillVault Studio Full Catalog (123 Pages · Instant Whop Checkout):** https://stephanbaum.github.io/skillvault-store/
+- **SkillVault Studio Full Catalog (143 Pages · Instant Whop Checkout):** https://stephanbaum.github.io/skillvault-store/
 - **Whop All-Access Pass:** https://whop.com/brussobaum-de/products?utm_source=github-free-repo&utm_medium=readme&utm_campaign=multi-marketplace
 
 Support & Issues: https://github.com/StephanBaum/skillvault-free-skills/issues
