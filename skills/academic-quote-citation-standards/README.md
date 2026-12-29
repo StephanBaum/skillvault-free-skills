@@ -29,11 +29,11 @@ node scripts/byok-tools.mjs check-env
 
 Zero orphan citations and clean BibTeX? Now verify facts from primary Tier 1 sources and back every claim with graded peer-reviewed studies.
 
-- [**Academic Facts & Primary Source Researcher**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=academic-quote-citation-standards&utm_campaign=academic-facts-source-researcher) ($5.99) — VERIFY FACTS. PRIMARY ONLY.
-- [**Back Up Academic Claims with Real Evidence**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=academic-quote-citation-standards&utm_campaign=academic-claim-evidence-backer) ($9.99) — BACK CLAIMS WITH PROOF.
+- [**Academic Facts & Primary Source Researcher**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=academic-quote-citation-standards&utm_campaign=academic-facts-source-researcher) ($5.99) — VERIFY FACTS. PRIMARY ONLY.
+- [**Back Up Academic Claims with Real Evidence**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=academic-quote-citation-standards&utm_campaign=academic-claim-evidence-backer) ($9.99) — BACK CLAIMS WITH PROOF.
 
-- **Recommended Bundle:** [Academic Writing & Evidence Suite (5-in-1) — $16.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=academic-quote-citation-standards&utm_campaign=academic-writing-evidence-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=academic-quote-citation-standards&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Academic Writing & Evidence Suite (5-in-1) — $16.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=academic-quote-citation-standards&utm_campaign=academic-writing-evidence-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=academic-quote-citation-standards&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

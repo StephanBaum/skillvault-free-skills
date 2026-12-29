@@ -29,11 +29,11 @@ node scripts/byok-tools.mjs check-env
 
 Cleaned your copy to 95+ Human Voice? Upgrade full landing-page conversions and redesign visual UI with zero AI slop.
 
-- [**Landing Page CRO & Anti-AI-Slop Conversion Rewriter**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=anti-ai-slop-cro-rewriter) ($3.99) — Strip 24+ AI-slop clichés & rewrite landing pages for real paid-traffic conversion
-- [**Anti-Slop Website & App Redesign Studio**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=anti-slop-website-redesign-studio) ($12.99) — KILL GENERIC AI WEB DESIGN
+- [**Landing Page CRO & Anti-AI-Slop Conversion Rewriter**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=anti-ai-slop-cro-rewriter) ($3.99) — Strip 24+ AI-slop clichés & rewrite landing pages for real paid-traffic conversion
+- [**Anti-Slop Website & App Redesign Studio**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=anti-slop-website-redesign-studio) ($12.99) — KILL GENERIC AI WEB DESIGN
 
-- **Recommended Bundle:** [High-Demand Growth, Creative & Outbound Pack (4 Skills) — $9.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=growth-conversion-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [High-Demand Growth, Creative & Outbound Pack (4 Skills) — $9.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=growth-conversion-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=anti-slop-prompt-copy-humanizer&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

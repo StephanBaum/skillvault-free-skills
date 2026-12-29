@@ -29,11 +29,11 @@ node scripts/byok-tools.mjs check-env
 
 Cleared Rust traps from your .blood files? Lock down package.blood caps and add deterministic MemFs and pkg/verify tests.
 
-- [**Blood Effects, Caps & Pre-Alpha Security Auditor**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=blood-idiom-rust-migrator&utm_campaign=blood-effects-security-cap-auditor) ($7.99) — Lock Down Blood Caps.
-- [**Blood Verify, Property & Deterministic Test Architect**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=blood-idiom-rust-migrator&utm_campaign=blood-verify-test-architect) ($9.99) — Prove Every Blood State.
+- [**Blood Effects, Caps & Pre-Alpha Security Auditor**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=blood-idiom-rust-migrator&utm_campaign=blood-effects-security-cap-auditor) ($7.99) — Lock Down Blood Caps.
+- [**Blood Verify, Property & Deterministic Test Architect**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=blood-idiom-rust-migrator&utm_campaign=blood-verify-test-architect) ($9.99) — Prove Every Blood State.
 
-- **Recommended Bundle:** [Blood Lang Systems, Security & Verify Suite (3-in-1) — $14.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=blood-idiom-rust-migrator&utm_campaign=blood-lang-systems-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=blood-idiom-rust-migrator&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Blood Lang Systems, Security & Verify Suite (3-in-1) — $14.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=blood-idiom-rust-migrator&utm_campaign=blood-lang-systems-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=blood-idiom-rust-migrator&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

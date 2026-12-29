@@ -29,11 +29,11 @@ node scripts/byok-tools.mjs check-env
 
 Translated your MATLAB and LaTeX equations cleanly? Audit SI dimensional homogeneity and plot shaded parameter-sweep regimes.
 
-- [**MATLAB Formula Verifier & Dimensional Unit Auditor**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=matlab-equation-bug-unit-auditor) ($6.99) — Catch Math Bugs Early.
-- [**MATLAB Formula & Parameter Sweep Didactic Plot Lab**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=matlab-formula-plot-didactic-lab) ($7.99) — Plot Models. Show Regimes.
+- [**MATLAB Formula Verifier & Dimensional Unit Auditor**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=matlab-equation-bug-unit-auditor) ($6.99) — Catch Math Bugs Early.
+- [**MATLAB Formula & Parameter Sweep Didactic Plot Lab**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=matlab-formula-plot-didactic-lab) ($7.99) — Plot Models. Show Regimes.
 
-- **Recommended Bundle:** [Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1) — $19.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=stem-formulas-visuals-lean-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1) — $19.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=stem-formulas-visuals-lean-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=matlab-formula-latex-translator&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

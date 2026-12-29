@@ -32,12 +32,12 @@ node scripts/byok-tools.mjs check-env
 
 Found winning competitor Meta hooks? Reverse-engineer their landing page funnel, extract spoken video hooks, and pre-flight your ad copy against 28 Meta policy rules.
 
-- [**Meta Ads Competitor Funnel & Offer Teardown**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-ads-funnel-offer-teardown) ($2.99) — Reverse-engineer competitor Meta ad funnels, offers & message scent
-- [**Meta Video Ad Hook & UGC Script Deconstructor**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-video-hook-script-extractor) ($2.99) — Extract spoken Meta video ad transcripts & deconstruct 3-second hooks
-- [**Meta Ad Policy & Rejection Pre-Flight Checker**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-ad-policy-compliance-checker) ($2.49) — Catch Meta ad policy bans before you publish — 28-rule pre-flight linter
+- [**Meta Ads Competitor Funnel & Offer Teardown**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-ads-funnel-offer-teardown) ($2.99) — Reverse-engineer competitor Meta ad funnels, offers & message scent
+- [**Meta Video Ad Hook & UGC Script Deconstructor**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-video-hook-script-extractor) ($2.99) — Extract spoken Meta video ad transcripts & deconstruct 3-second hooks
+- [**Meta Ad Policy & Rejection Pre-Flight Checker**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-ad-policy-compliance-checker) ($2.49) — Catch Meta ad policy bans before you publish — 28-rule pre-flight linter
 
-- **Recommended Bundle:** [Meta Ads Full-Stack Mastery Pack (9 Skills) — $14.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-ads-mastery-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Meta Ads Full-Stack Mastery Pack (9 Skills) — $14.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=meta-ads-mastery-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=meta-ad-library-spy&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

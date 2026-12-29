@@ -32,11 +32,11 @@ node scripts/byok-tools.mjs check-env
 
 Cleared every stat and broken link from your draft? Turn verified insights into swipeable carousels or a clickable product tour.
 
-- [**LinkedIn & Instagram Carousel Studio (PDF + PNG)**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=linkedin-instagram-carousel-studio) ($5) — SWIPE-READY CAROUSELS
-- [**Interactive Product Demo Tour Builder (HTML)**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=interactive-product-demo-tour-builder) ($7) — CLICKABLE APP TOURS
+- [**LinkedIn & Instagram Carousel Studio (PDF + PNG)**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=linkedin-instagram-carousel-studio) ($5) — SWIPE-READY CAROUSELS
+- [**Interactive Product Demo Tour Builder (HTML)**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=interactive-product-demo-tour-builder) ($7) — CLICKABLE APP TOURS
 
-- **Recommended Bundle:** [Viral Builders, Roblox, Carousels & n8n Pack (5 Skills) — $14.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=viral-builders-automation-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Viral Builders, Roblox, Carousels & n8n Pack (5 Skills) — $14.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=viral-builders-automation-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=ai-draft-report-fact-checker&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

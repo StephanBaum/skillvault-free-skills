@@ -29,11 +29,11 @@ node scripts/byok-tools.mjs check-env
 
 Polished your prose with locked citations and stats? Audit APA/MLA/Chicago/IEEE quotes and stress-test your argument against Reviewer 2.
 
-- [**Academic Quote & Citation Standards Checker**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=academic-prose-clarity-editor&utm_campaign=academic-quote-citation-standards) (Free) — FIX EVERY CITATION FAST.
-- [**Academic Argumentation Defender & Reviewer-2 Lab**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=academic-prose-clarity-editor&utm_campaign=academic-argument-defender) ($7.99) — BULLETPROOF YOUR THESIS.
+- [**Academic Quote & Citation Standards Checker**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=academic-prose-clarity-editor&utm_campaign=academic-quote-citation-standards) (Free) — FIX EVERY CITATION FAST.
+- [**Academic Argumentation Defender & Reviewer-2 Lab**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=academic-prose-clarity-editor&utm_campaign=academic-argument-defender) ($7.99) — BULLETPROOF YOUR THESIS.
 
-- **Recommended Bundle:** [Academic Writing & Evidence Suite (5-in-1) — $16.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=academic-prose-clarity-editor&utm_campaign=academic-writing-evidence-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=academic-prose-clarity-editor&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Academic Writing & Evidence Suite (5-in-1) — $16.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=academic-prose-clarity-editor&utm_campaign=academic-writing-evidence-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=academic-prose-clarity-editor&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

@@ -32,11 +32,11 @@ node scripts/byok-tools.mjs check-env
 
 Confirmed active company standing? Run deep UBO/financial due diligence and scan vendor MSAs before signing.
 
-- [**Company Due-Diligence Dossier**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=eu-us-company-kyb-checker&utm_campaign=due-diligence-dossier) ($15) — Official registry, finance, news & risk flags — compiled in 1 prompt
-- [**US Statutory Research & Contract Redline Shield**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=eu-us-company-kyb-checker&utm_campaign=vaquill-us-law-and-contract-shield) ($15) — Spot 16 contract traps offline ($0) + verify US statutes live with Vaquill
+- [**Company Due-Diligence Dossier**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=eu-us-company-kyb-checker&utm_campaign=due-diligence-dossier) ($15) — Official registry, finance, news & risk flags — compiled in 1 prompt
+- [**US Statutory Research & Contract Redline Shield**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=eu-us-company-kyb-checker&utm_campaign=vaquill-us-law-and-contract-shield) ($15) — Spot 16 contract traps offline ($0) + verify US statutes live with Vaquill
 
-- **Recommended Bundle:** [Executive Ops, Legal, Strategy & Compliance Pack (6 Skills) — $14.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=eu-us-company-kyb-checker&utm_campaign=executive-ops-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=eu-us-company-kyb-checker&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Executive Ops, Legal, Strategy & Compliance Pack (6 Skills) — $14.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=eu-us-company-kyb-checker&utm_campaign=executive-ops-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=eu-us-company-kyb-checker&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

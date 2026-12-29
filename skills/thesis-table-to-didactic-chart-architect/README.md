@@ -29,11 +29,11 @@ node scripts/byok-tools.mjs check-env
 
 Locked the cleanest honest chart blueprint? Compile it directly into pure SVG, MATLAB 600 DPI, and Overleaf pgfplots.
 
-- [**Data Table to Didactic Thesis Figures (SVG & MATLAB)**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=didactic-thesis-figure-studio) ($9.99) — Tables Into Proof Charts.
-- [**Academic Prose Clarity & Journal Style Editor**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=academic-prose-clarity-editor) (Free) — CUT BLOAT. PUBLISH FAST.
+- [**Data Table to Didactic Thesis Figures (SVG & MATLAB)**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=didactic-thesis-figure-studio) ($9.99) — Tables Into Proof Charts.
+- [**Academic Prose Clarity & Journal Style Editor**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=academic-prose-clarity-editor) (Free) — CUT BLOAT. PUBLISH FAST.
 
-- **Recommended Bundle:** [Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1) — $19.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=stem-formulas-visuals-lean-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1) — $19.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=stem-formulas-visuals-lean-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=thesis-table-to-didactic-chart-architect&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

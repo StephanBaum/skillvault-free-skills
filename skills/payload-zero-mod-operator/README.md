@@ -32,11 +32,11 @@ node scripts/payload-cli.js check-env
 
 Already automating client CMS operations? Add automated lead audits, SOC 2 evidence collection, and high-ticket offer engineering.
 
-- [**SOC 2 & ISO Evidence Collector**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=soc2-evidence-collector) ($15) — Assemble a timestamped SOC 2 CC6–CC9 evidence packet in 3 minutes
-- [**Lead Audit Sniper**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=lead-audit-sniper) ($9.99) — Turn 1 prompt into a verified, audit-backed B2B prospect list
-- [**Hormozi $100M Sales Playbook OS**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=hormozi-sales-playbook) ($4.99) — The complete $100M Offers, Leads, Money Models & C.L.O.S.E.R. engine — with real math
+- [**SOC 2 & ISO Evidence Collector**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=soc2-evidence-collector) ($15) — Assemble a timestamped SOC 2 CC6–CC9 evidence packet in 3 minutes
+- [**Lead Audit Sniper**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=lead-audit-sniper) ($9.99) — Turn 1 prompt into a verified, audit-backed B2B prospect list
+- [**Hormozi $100M Sales Playbook OS**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=hormozi-sales-playbook) ($4.99) — The complete $100M Offers, Leads, Money Models & C.L.O.S.E.R. engine — with real math
 
-- **Recommended Bundle:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=payload-zero-mod-operator&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 

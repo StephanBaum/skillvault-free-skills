@@ -32,11 +32,11 @@ node scripts/byok-tools.mjs check-env
 
 Found your winning TikTok hooks? Turn your next shoot into safe-zone 9:16 animated captions and frame-accurate WAV SFX.
 
-- [**Kinetic Captions & Shorts Auto-Cutter (FFmpeg + ASS)**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=tiktok-ad-library-competitor-spy&utm_campaign=kinetic-captions-ffmpeg-shorts-cutter) (Free) — AUTO-CUT & VIRAL CAPTIONS
-- [**Video & Game SFX Pack Studio (Cue Sheet + Real WAV)**](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=tiktok-ad-library-competitor-spy&utm_campaign=video-game-sfx-pack-studio) ($5) — PRO VIDEO & GAME SFX PACK
+- [**Kinetic Captions & Shorts Auto-Cutter (FFmpeg + ASS)**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=tiktok-ad-library-competitor-spy&utm_campaign=kinetic-captions-ffmpeg-shorts-cutter) (Free) — AUTO-CUT & VIRAL CAPTIONS
+- [**Video & Game SFX Pack Studio (Cue Sheet + Real WAV)**](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=tiktok-ad-library-competitor-spy&utm_campaign=video-game-sfx-pack-studio) ($5) — PRO VIDEO & GAME SFX PACK
 
-- **Recommended Bundle:** [Viral Creator, Video & Sponsorship Pack (5 Skills) — $12.99](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=tiktok-ad-library-competitor-spy&utm_campaign=viral-creator-media-pack)
-- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://polar.sh/brussobaum?utm_source=skill-readme&utm_medium=tiktok-ad-library-competitor-spy&utm_campaign=skillvault-all-access)
+- **Recommended Bundle:** [Viral Creator, Video & Sponsorship Pack (5 Skills) — $12.99](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=tiktok-ad-library-competitor-spy&utm_campaign=viral-creator-media-pack)
+- **Complete All-Access Vault:** [SkillVault Complete All-Access Vault (All 103 Skills) — $49](https://whop.com/brussobaum-de/products?utm_source=skill-readme&utm_medium=tiktok-ad-library-competitor-spy&utm_campaign=skillvault-all-access)
 
 > Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.
 
